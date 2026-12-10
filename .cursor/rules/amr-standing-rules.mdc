@@ -45,3 +45,6 @@ alwaysApply: true
 
 ## Language
 - Amr writes Egyptian Arabic; reply to him in short Egyptian Arabic.
+
+## Acceptance
+- `law:sandbox_prove_then_lock`: ALWAYS (every request + every repo). Official docs first; sandbox each candidate; repeat winners to stable quality; then lock. Do not wait for the owner to ask. Rule: `.cursor/rules/sandbox-prove-then-lock.mdc`.

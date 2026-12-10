@@ -1,0 +1,54 @@
+---
+description: law:sandbox_prove_then_lock — دائم في كل ريبو وكل طلب: ساندبوكس لكل احتمال → كرّر الناجح لثبات الجودة → lock. توثيق رسمي أولاً. من غير ما المالك يطلب المنهج.
+alwaysApply: true
+---
+
+# law:sandbox_prove_then_lock (permanent, any repo)
+
+ALWAYS. Default work methodology for every Cursor agent, chat, subagent, and bot run in every repo. Permanent. Do not ask again. Do not wait for the owner to say نفذ المنهج / sandbox / prove-then-lock.
+
+## Scope (repo, not account)
+
+- Source of truth is **this repository**: `.cursor/rules/sandbox-prove-then-lock.mdc`, `AGENTS.md`, and Neon `sdna_docs.law:sandbox_prove_then_lock`.
+- **Not** tied to one personal Cursor login. Cursor Dashboard → User Rules is optional personal paste only — never the SoT.
+- Same lock for every Cursor account that opens this repo (`admin@`, `info@`, `ammr`, `rfq`, `any_bot`). No account is special.
+- Applies on every request by default. Owner must not need to re-request this methodology.
+
+## Method (before locking a change)
+
+1. **Official docs first** when the change depends on a tool, API, SDK, or platform: read the vendor/official documentation for bounds, capabilities, quotas, and forbidden shapes. Guessing past the docs wastes cycles.
+2. **Sandbox each candidate** (كل احتمال): isolate one hypothesis per sandbox / ephemeral proof / local fixture / dry-run. Prefer cheap isolated proof over a production deploy wait.
+3. **Repeat the winners** until quality is stable (same acceptance result across repeats — not a one-lucky pass).
+4. **Then lock**: commit on `main`, ship the Neon/docs mirrors, and deploy only after the proof is stable.
+
+Goal: cut time and spend on approaches that were never proven, and stop “deploy and wait” on theoretical, unvalidated ideas.
+
+## What counts as a sandbox
+
+- An isolated proof environment for **one** candidate approach: Vercel Sandbox, local/offline lab, fixture test, ephemeral preview that is not the production lock path, or an equivalent dry-run that does not burn a production deploy cycle as the first experiment.
+- Parallel sandboxes for independent candidates are encouraged (`law:acceleration_max_subagents`). Serialize only when they conflict on the same write/deploy.
+
+## Tiny exceptions
+
+- Pure typo / comment / handoff docs that cannot change runtime behavior may use one short proof path.
+- Still forbidden: using production deploy-and-wait as the **first** experiment for an unproven runtime approach.
+
+## Forbidden
+
+- Waiting for the owner to ask for this methodology before using it
+- Locking the first attempt without quality stability
+- Deploy-and-wait as the primary proof for a theoretical, unvalidated approach
+- Skipping official docs when the change depends on a third-party tool or API
+- Treating a single lucky pass as “stable” when the acceptance criterion needs repeats
+- Inventing a second prove-before-ship law key
+
+## Cross-locks
+
+- `law:done_requires_evidence` / FINAL QA proof lines
+- `law:plan_lands_complete` (full accepted plan still lands after proof)
+- `law:acceleration_max_subagents` (parallel sandbox tracks)
+- `law:agent_area_map`
+
+## Neon
+
+- Mirror: `sdna_docs.law:sandbox_prove_then_lock` (`not account-scoped`, `sot=repo`).

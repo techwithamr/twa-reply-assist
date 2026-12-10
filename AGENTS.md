@@ -41,3 +41,5 @@
 
 ### Language
 - Amr writes Egyptian Arabic; reply to him in short Egyptian Arabic.
+
+- `law:sandbox_prove_then_lock`: ALWAYS (every request + every repo). Official docs first; sandbox each candidate; repeat winners until quality is stable; then lock and deploy. Do not wait for the owner to ask. Do not use production deploy-and-wait as the first experiment. Rule: `.cursor/rules/sandbox-prove-then-lock.mdc`. Neon `sdna_docs.law:sandbox_prove_then_lock`.
