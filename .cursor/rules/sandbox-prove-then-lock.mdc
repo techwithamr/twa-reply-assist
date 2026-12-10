@@ -5,14 +5,14 @@ alwaysApply: true
 
 # law:sandbox_prove_then_lock (permanent, any repo)
 
-ALWAYS. Default work methodology for every Cursor agent, chat, subagent, and bot run in every repo. Permanent. Do not ask again. Do not wait for the owner to say نفذ المنهج / sandbox / prove-then-lock.
+ALWAYS. Standing work methodology for every Cursor agent, chat, subagent, and bot run in every repo. Permanent. Do not ask again. Do not wait for the owner to say نفذ المنهج / sandbox / prove-then-lock.
 
 ## Scope (repo, not account)
 
 - Source of truth is **this repository**: `.cursor/rules/sandbox-prove-then-lock.mdc`, `AGENTS.md`, and Neon `sdna_docs.law:sandbox_prove_then_lock`.
 - **Not** tied to one personal Cursor login. Cursor Dashboard → User Rules is optional personal paste only — never the SoT.
 - Same lock for every Cursor account that opens this repo (`admin@`, `info@`, `ammr`, `rfq`, `any_bot`). No account is special.
-- Applies on every request by default. Owner must not need to re-request this methodology.
+- Applies on every request as standing method. Owner must not need to re-request this methodology.
 
 ## Method (before locking a change)
 
